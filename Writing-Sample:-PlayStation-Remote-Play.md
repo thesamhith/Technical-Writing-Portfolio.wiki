@@ -3,7 +3,7 @@
 ## Contents
 
 | # | Topic |
-|---|-------|
+|---|:------|
 | 1 | [What is it?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#what-is-playstation-remote-play) |
 | 2 | [What equipment is needed?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#what-equipment-is-needed-to-set-up-ps-remote-play)
 | 3 | [How to set it up?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#how-to-set-up-ps-remote-play) |
@@ -16,17 +16,20 @@ The PS Remote Play is a feature developed and retrofitted by Sony into the rapid
 ## What equipment is needed to set up PS Remote Play?
 
 | Equipment | Purpose |
-|-----------|---------| 
+|:----------|:--------| 
 | PlayStation Console | Source platform where the game will run |
 | Android/iOS Smartphone | To stream the game on your phone |
 | Android Tablet/iPad | To stream the game on your tablet device |
 | Windows PC/Mac | To stream the game on your computer |
+| Android TV/Apple Tv | To stream 
 | PlayStation Network ID (PSN ID) | To sign into the PlayStation Remote Play app and register your console and streaming device(s) |
-| PS Remote Play App | To facilitate the link between the console and the streaming device | 
+| PS Remote Play App (Available free of charge) | To facilitate the link between the console and the streaming device | 
 | Wi-Fi/Mobile Data/Broadband Connection | To establish the domestic network that streams the game from the console to another device | 
 
 ## How to set up PS Remote Play?
-Once you've the equipment needed to set up the 
+Follow these steps to set up PS Remote Play once you've your streaming device and internet connection figured out:
+
+**Step 1**: Download the PS Remote Play app on your streaming device   
 
 ## How to use PS Remote Play?
 
