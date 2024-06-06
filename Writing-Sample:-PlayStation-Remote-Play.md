@@ -16,3 +16,7 @@ The PS Remote Play is a feature developed and retrofitted by Sony into the rapid
 | PlayStation Network ID (PSN ID) | To sign into the PlayStation Remote Play app and register your console and streaming device(s) |
 | PS Remote Play App | To facilitate the link between the console and the streaming device | 
 | Wi-Fi/Mobile Data/Broadband Connection | To establish the domestic network that streams the game from the console to another device | 
+
+## How to set up PS Remote Play?
+
+## How to use PS Remote Play?
