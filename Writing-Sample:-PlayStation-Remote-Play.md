@@ -40,18 +40,18 @@ Follow these steps to set up PS Remote Play once you've your streaming device an
 **Step 3**: Link your console to the PS Remote Play app.
 <br>
 <br>
-<img src="https://github.com/thesamhith/Technical-Writing/blob/main/74ghg4crehc91.jpg" width=15% height=15%>
+<img src="https://github.com/thesamhith/Technical-Writing/blob/main/74ghg4crehc91.jpg" width=25% height=25%>
 <br>
 
 **Step 4**: Enable the remote play option on your console. To do this, you'll need to go into **Settings**>**Remote Play**>**Enable Remote Play**
 <br>
 <br> 
-<img src="https://github.com/thesamhith/Technical-Writing/blob/f91c6723ba3a0835809acd3cc4c2b968a850ebd2/Screenshot%20(9).png" width=50% height=50%>
+<img src="https://github.com/thesamhith/Technical-Writing/blob/f91c6723ba3a0835809acd3cc4c2b968a850ebd2/Screenshot%20(9).png" width=70% height=70%>
 <br>
 
 **Step 5**: Click on the linked console name/number to begin the stream.
 <br>     
-<img src="https://github.com/thesamhith/Technical-Writing/blob/f91c6723ba3a0835809acd3cc4c2b968a850ebd2/PS-Remote-Play-1.jpg" width=15% height=15%>
+<img src="https://github.com/thesamhith/Technical-Writing/blob/f91c6723ba3a0835809acd3cc4c2b968a850ebd2/PS-Remote-Play-1.jpg" width=25% height=25%>
 
 ## Some key considerations
 While the PlayStation remote play feature works reasonably well in most scenarios, below are a few pointers to keep in mind before you set up your remote-play session.
@@ -66,7 +66,7 @@ While the PlayStation remote play feature works reasonably well in most scenario
 <br>
 
 4. **Remote Play on a Shared Console**: If you have an arrangement with a friend or a family member who let you play on their console using your PSN ID, you can play your games remotely given that the device your streaming on is on the same network as the console and is well within the domestic network range. Before you set up remote play for this purpose, you need to enable the console sharing and offline play option on the console. You can find this option by navigating to **Settings**>**Users and Accounts**>**Other**>**Console Sharing and Offline Play**
-<img src="https://github.com/thesamhith/Technical-Writing/blob/fcab5368e72b06be5b7bd17e6e8a96158491b10a/Screenshot%20(11).png" width=50% height=50%>        
+<img src="https://github.com/thesamhith/Technical-Writing/blob/fcab5368e72b06be5b7bd17e6e8a96158491b10a/Screenshot%20(11).png" width=70% height=70%>        
 <br>
 <br>
 
@@ -75,7 +75,7 @@ Make sure that this option isn't disabled. If it is, select the **Don't Disable*
 **Note**: Console sharing and offline play is a two-way street. If enabled, you can play the games purchased and owned by the console owner, but they would also be able to play the games owned and purchased by you.
 <br>
 <br>
-<img src="https://github.com/thesamhith/Technical-Writing/blob/fcab5368e72b06be5b7bd17e6e8a96158491b10a/Screenshot%20(12).png" width=50% height=50%>        
+<img src="https://github.com/thesamhith/Technical-Writing/blob/fcab5368e72b06be5b7bd17e6e8a96158491b10a/Screenshot%20(12).png" width=70% height=70%>        
 <br>
 
 5. **Remote Play Using Google Chromecast**: Good on Sony for adding this facility to the remote play feature. This is especially useful if the spare TV in your household isn't a Sony Bravia TV or a Google TV, which are able to communicate with the console using the PS Remote Play app that's downloadable from the Google Play Store. This use case remains largely unchanged even if you swapped out the Bravia/Google TV with an Apple TV. This is because the remote play app is downloadable from the iOS App Store as well.
