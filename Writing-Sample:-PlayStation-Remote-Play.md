@@ -69,9 +69,9 @@ While the PlayStation remote play feature works reasonably well in most scenario
 <br>
 <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Make sure that this option isn't disabled. If it is, select the **Don't Disable** prompt on screen.
+Make sure that this option isn't disabled. If it is, select the **Don't Disable** prompt on screen.
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Note**: Console sharing and offline play is a two-way street. If enabled, you can play the games purchased and owned by the console owner, but they would also be &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;able to play the games owned and purchased by you.
+**Note**: Console sharing and offline play is a two-way street. If enabled, you can play the games purchased and owned by the console owner, but they would also be able to play the games owned and purchased by you.
 <br>
 <br>
 <img src="https://github.com/thesamhith/Technical-Writing/blob/fcab5368e72b06be5b7bd17e6e8a96158491b10a/Screenshot%20(12).png" width=50% height=50%>        
@@ -79,7 +79,7 @@ While the PlayStation remote play feature works reasonably well in most scenario
 
 5. **Remote Play Using Google Chromecast**: Good on Sony for adding this facility to the remote play feature. This is especially useful if the spare TV in your household isn't a Sony Bravia TV or a Google TV, which are able to communicate with the console using the PS Remote Play app that's downloadable from the Google Play Store. This use case remains largely unchanged even if you swapped out the Bravia/Google TV with an Apple TV. This is because the remote play app is downloadable from the iOS App Store as well.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Things get a little trickier if the TV that's not connected to the console isn't a Bravia, a Google TV, or an Apple TV. For instance, the LG C1 OLED series. These TVs run &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;on LGs proprietary WebOS, which at the moment doesn't offer the PS remote play app. This is exactly when an intermediate streaming device such as Google &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Chromecast comes in really handy. In this scenario, you need to first set up your TV to be able to run Google Chromecast and then go about setting up PS remote &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;play as you would on a Google TV.
+Things get a little trickier if the TV that's not connected to the console isn't a Bravia, a Google TV, or an Apple TV. For instance, the LG C1 OLED series. These TVs run on LGs proprietary WebOS, which at the moment doesn't offer the PS remote play app. This is exactly when an intermediate streaming device such as Google Chromecast comes in really handy. In this scenario, you need to first set up your TV to be able to run Google Chromecast and then go about setting up PS remote play as you would on a Google TV.
 
 ***Watch this video to learn more***
 
