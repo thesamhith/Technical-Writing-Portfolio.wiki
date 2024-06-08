@@ -86,4 +86,4 @@ Things get a little trickier if the TV that's not connected to the console isn't
 
 [![Watch the video](https://github.com/thesamhith/Technical-Writing/blob/80818408c859a1b46f4b4e4b99dae8e84395275c/hqdefault.jpg)](https://www.youtube.com/watch?v=B_6HxDK49B4)
 
-[Jump to Top](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#playstation-remote-play-playing-on-a-screen-near-you)
+[Jump to Top](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample:-PlayStation-Remote-Play#playstation-remote-play-more-screens-more-play)
