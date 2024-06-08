@@ -4,10 +4,11 @@
 
 | # | Topic |
 |---|:------|
-| 1 | [What is it?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#what-is-playstation-remote-play) |
-| 2 | [What equipment is needed?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#what-equipment-is-needed-to-set-up-ps-remote-play)
-| 3 | [How to set it up?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#how-to-set-up-ps-remote-play) |
-| 4 | [Some key considerations](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#some-key-considerations) |
+| 1 | [What is it?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample:-PlayStation-Remote-Play#what-is-playstation-remote-play) |
+| 2 | [What equipment is needed?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample:-PlayStation-Remote-Play#what-equipment-is-needed-to-set-up-ps-remote-play)
+| 3 | [How to set it up?](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample:-PlayStation-Remote-Play#how-to-set-up-ps-remote-play) |
+| 4 | [Some key considerations](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample:-PlayStation-Remote-Play#some-key-considerations) |
+
 ## What is PlayStation Remote Play?
 Ever had to abruptly forfeit a gaming session right in the middle of a boss fight because your kid wanted to watch their favorite cartoon show? Ever abandoned your online squad to fend for themselves against the bad guys because your folks rather catch a movie or the latest web series instead? The PlayStation Remote Play (PS Remote Play) is here to put such interruptions to bed, for good!  
 
