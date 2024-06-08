@@ -61,7 +61,7 @@ While the PlayStation remote play feature works reasonably well in most scenario
 2. **Mobile Data**: The jury's still out on this one. There's a faction of players who've given the remote play feature a try using their mobile data, opining that it works as it is supposed to. However, there's another faction of players who think anything but that! Players from the latter faction have let their disappointments about the remote play feature known in public through various forums, owing to unstable mobile networks, data buffering issues, expensive data plans, subpar image quality, resolution, and more. My honest recommendation: it's an easy avoid if your mobile network isn't the greatest in the world!
 
 3. **Controller vs Touch Controls**: Though this is a moot point for hardcore gamers, it is worth mentioning that the haptic feedback generated while using touch controls on a streaming device are surprisingly good. The control layout too pays decent tribute to the controller, in terms of button placements and ergonomics. However, the overarching issue remains that these controls are pretty much stamped onto the streaming real estate, which is a huge detriment to folks playing on their phones or mini tablets.
-<img src="https://github.com/thesamhith/Technical-Writing/blob/fcab5368e72b06be5b7bd17e6e8a96158491b10a/w644.jpg" width=50% height=50%>        
+<img src="https://github.com/thesamhith/Technical-Writing/blob/fcab5368e72b06be5b7bd17e6e8a96158491b10a/w644.jpg" width=70% height=70%>        
 <br>
 <br>
 
