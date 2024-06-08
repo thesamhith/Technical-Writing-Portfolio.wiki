@@ -34,13 +34,23 @@ Follow these steps to set up PS Remote Play once you've your streaming device an
  - If you're using an Android device to stream your games, you can get the app for free here: [Download from Google Play](https://play.google.com/store/apps/details?id=com.playstation.remoteplay&hl)
  - If you're using an Apple device for your game-streaming purposes, get the app for free here: [Download from App Store](https://apps.apple.com/app/ps4-remote-play/id1436192460#?platform=iphone)
 
-**Step 2**: Sign into the PS Remote Play using your PSN ID.
+**Step 2**: Sign into the PS Remote Play using your PSN ID. Please note that this must be the same ID you use to login to your console.
+<br>
+<br>
+<img src="https://github.com/thesamhith/Technical-Writing/blob/main/74ghg4crehc91.jpg" width=15% height=15%>
+<br>
 
-**Step 3**: Register your console on the PS Remote Play app.
+**Step 3**: Link your console to the PS Remote Play app.
 
-**Step 4**: Enable the remote play option on your console.
+**Step 4**: Enable the remote play option on your console. To do this, you'll need to go into **Settings**>**Remote Play**>**Enable Remote Play**
+<br>
+<br> 
+<img src="https://github.com/thesamhith/Technical-Writing/blob/f91c6723ba3a0835809acd3cc4c2b968a850ebd2/Screenshot%20(9).png" width=50% height=50%>
+<br>
 
-**Step 5**: Click on the registered console to begin the stream.     
+**Step 5**: Click on the linked console name/number to begin the stream.
+<br>     
+<img src="https://github.com/thesamhith/Technical-Writing/blob/f91c6723ba3a0835809acd3cc4c2b968a850ebd2/PS-Remote-Play-1.jpg" width=15% height=15%>
 
 ## Some key considerations
 
