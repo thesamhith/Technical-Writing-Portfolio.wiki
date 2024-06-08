@@ -1,4 +1,4 @@
-# PlayStation Remote Play: Playing on a Screen Near You!
+# PlayStation Remote Play: More Screens, More Play!
 
 ## Contents
 
@@ -21,7 +21,8 @@ The PS Remote Play is a feature developed and retrofitted by Sony into the rapid
 | Android/iOS Smartphone | To stream the game on your phone |
 | Android Tablet/iPad | To stream the game on your tablet device |
 | Windows PC/Mac | To stream the game on your computer |
-| Android TV/Apple Tv | To stream 
+| Android TV/Apple Tv | To stream the game on another TV in the household or within the domestic network range |
+| PlayStation Portal Remote Player (Purchase required) | To stream the game on the handheld portal | 
 | PlayStation Network ID (PSN ID) | To sign into the PlayStation Remote Play app and register your console and streaming device(s) |
 | PS Remote Play App (Available free of charge) | To facilitate the link between the console and the streaming device | 
 | Wi-Fi/Mobile Data/Broadband Connection | To establish the domestic network that streams the game from the console to another device | 
@@ -29,8 +30,18 @@ The PS Remote Play is a feature developed and retrofitted by Sony into the rapid
 ## How to set up PS Remote Play?
 Follow these steps to set up PS Remote Play once you've your streaming device and internet connection figured out:
 
-**Step 1**: Download the PS Remote Play app on your streaming device   
+**Step 1**: Download the PS Remote Play app on your streaming device of choice.
+ - If you're using an Android device to stream your games, you can get the app for free here: [Download from Google Play](https://play.google.com/store/apps/details?id=com.playstation.remoteplay&hl)
+ - If you're using an Apple device for your game-streaming purposes, get the app for free here: [Download from App Store](https://apps.apple.com/app/ps4-remote-play/id1436192460#?platform=iphone)
 
-## How to use PS Remote Play?
+**Step 2**: Sign into the PS Remote Play using your PSN ID.
+
+**Step 3**: Register your console on the PS Remote Play app.
+
+**Step 4**: Enable the remote play option on your console.
+
+**Step 5**: Click on the registered console to begin the stream.     
+
+## Some key considerations
 
 [Jump to Top](https://github.com/thesamhith/Technical-Writing/wiki/Writing-Sample%3A-PlayStation-Remote-Play/_edit#playstation-remote-play-playing-on-a-screen-near-you)
