@@ -96,3 +96,33 @@ The `PUT` method can be used to perform this function.
 "blocked": true,
 "expiryDate": "2025-12-31"
 }`
+
+### Setting the Card Limit
+Using this API, you can send a request to the server to update the daily or monthly limit of a customer's debit or credit card.
+
+#### Method Used
+The `PUT` method can be used to perform this function.
+
+#### Corresponding Endpoint
+`{{base_url}}/cards/set-limits`
+
+#### Request Parameters
+
+| Parameters | Description | Requisite Type | Example Value |
+|------------|-------------|----------------|---------------|
+| cardId | This is the 6-digit alphanumeric card identification number generated during card issuance | Mandatory | Xyz123 |
+| customerID | This is the 9-digit numeric customer identification number | Mandatory | 123456789 |
+| cardType | This is the type of the card | Mandatory | Debit/Credit |
+| dailyLimit | This is to set or update the daily limit | Mandatory | 100 USD |
+| monthlyLimit | This is to set or update the monthly limit | Mandatory | 800 USD |
+| expiryDate | This is the card expiry date | Mandatory | 2025-12-31 |
+
+#### Response Example
+`{ 200 OK
+"cardId": "ABC123",
+"customerId": "123456789",
+"cardType": "debit",
+"dailyLimit": 100,
+"monthlyLimit": 800,
+"expiryDate": "2025-12-31"
+}`
