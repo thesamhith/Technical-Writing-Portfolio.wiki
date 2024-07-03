@@ -154,3 +154,5 @@ The `POST` method can be used to perform this function.
 "reportType": "lost",
 "expiryDate": "2025-12-31"
 }`
+
+[Jump to Top](https://github.com/thesamhith/Technical-Writing-Portfolio/wiki/Writing-Sample:-API-Documentation-for-a-Card-Management-System#api-overview)
