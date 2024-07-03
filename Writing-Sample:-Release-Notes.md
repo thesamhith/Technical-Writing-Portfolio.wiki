@@ -1,4 +1,4 @@
-Month-Date-Year
+#### Month-Date-Year
 
 ## Here's What’s New in Version xxx/Build xxx:
 
