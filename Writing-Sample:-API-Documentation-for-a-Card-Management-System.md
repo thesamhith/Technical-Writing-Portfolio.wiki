@@ -126,3 +126,31 @@ The `PUT` method can be used to perform this function.
 "monthlyLimit": 800,
 "expiryDate": "2025-12-31"
 }`
+
+### Reporting a Lost/Stolen Card
+You can send a request to the server to report the loss or theft of the customer's debit or credit card using this API.
+
+#### Method Used
+The `POST` method can be used to perform this function.
+
+#### Corresponding Endpoint
+`{{base_url}}/cards/report-lost-stolen`
+
+#### Request Parameters
+
+| Parameters | Description | Requisite Type | Example Value |
+|------------|-------------|----------------|---------------|
+| cardId | This is the 6-digit alphanumeric card identification number generated during card issuance | Mandatory | Xyz123 |
+| customerID | This is the 9-digit numeric customer identification number | Mandatory | 123456789 |
+| cardType | This is the type of the card | Mandatory | Debit/Credit |
+| reportType | This is to mention if the card was lost/stolen | Mandatory | Lost/Stolen |
+| expiryDate | This is the card expiry date | Mandatory | 2025-12-31 |
+
+#### Response Example
+`{ 200 OK
+"cardId": "ABC123",
+"customerId": "123456789",
+"cardType": "debit",
+"reportType": "lost",
+"expiryDate": "2025-12-31"
+}`
