@@ -21,3 +21,50 @@ Follow the procedure detailed below to gain authorization and authenticate yours
 5. Select the **Variable** and provide input as **"secret_key"**.
 6. In the **Current value**, paste the secret API Key, which you copied.
 7. Click **Save**.
+
+### Authorization
+1. Under the **Collection** menu click on the forked API collection.
+2. Under the **Authorization** tab, select the **authorization Type** as **Bearer Token**.
+3. In **Token**, type {{ and select the variable name **secret_key** which you created in the environment.
+4. Click **Save**. The API setup is now ready to authenticate your API calls.
+
+## Card Management Functions
+The following functions can be performed using this API:
+1. Issuing a New Card
+2. Blocking/Unblocking a Card
+3. Setting the Card Limit
+4. Reporting a Lost/Stolen Card
+
+### Issuing a New Card
+Courtesy of this API, you can send a request to the server to issue a new card to the customer with the card type, limit, and expiry date details.
+
+#### Method Used
+The `POST` method can be used to perform this function.
+
+#### Corresponding Endpoint
+`{{base_url}}/cards/issue`
+
+#### Request Parameters
+
+| Parameters | Description | Requisite Type | Example Value |
+|------------|-------------|----------------|---------------|
+| cardId | This is the 6-digit alphanumeric card identification number generated during card issuance | Mandatory | Xyz123 |
+| customerID | This is the 9-digit numeric customer identification number | Mandatory | 123456789 |
+| cardType | This is the type of the card | Mandatory | Debit/Credit |
+| limit | This is the debit/credit card limit | Mandatory | 1000 USD |
+| expiryDate | This is the card expiry date | Mandatory | 2025-12-31 |
+
+#### Response Example
+`{ 200 OK
+"cardId": "ABC123",
+"customerId": "123456789",
+"cardType": "debit",
+"limit": 1000,
+"expiryDate": "2025-12-31"
+}`
+
+#### Response Codes
+| Code | Description |
+|------|-------------|
+| 200 | Standard response for a successful request |
+| 404 | Response indicating an invalid request or an error on the client end |
