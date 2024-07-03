@@ -1,1 +1,1 @@
-Click on the link to download a copy of the sample white paper.
+[Click here to download a copy of the sample white paper](https://github.com/thesamhith/Technical-Writing-Portfolio/blob/ce6a79974e41ca4875baeba0b9b753e1c68d846f/White%20Paper_Samhith.pdf)
