@@ -1,4 +1,4 @@
-## API Overview
+## API Overview: Debit/Credit Card Management System
 This document aims at enabling users/developers to perform various functions associated with a debit/credit card's lifecycle. The API under the scope of this document, hypothetically, caters to a card management application that can manage the end-to-end lifecycle of EMV and magnetic stripe cards from issuance to closure. Developers/users can use this API to create a variety of products/programs that have these cards at the heart of their applications.
 
 ## Accessing the API
