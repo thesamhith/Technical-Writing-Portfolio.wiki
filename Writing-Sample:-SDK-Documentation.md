@@ -1,7 +1,7 @@
 This document details the functions and commands required to use the Plattar SDK vX.YY.X onwards.
 
 ## Base Engine Setup
-The base Plattar engine can be set up using the following code block:
+The base Plattar engine can be set up using the following code block provisioned by Plattar:
 
 
      import PlattarSDK
@@ -33,3 +33,44 @@ The base Plattar engine can be set up using the following code block:
      // the App View should be the same size as the Device Screen. Use the resize() functionality if
      // different sizes are required.
      let appView:UIView = app.getParentView()
+
+## Engine Documentation
+
+#### Setup Function: `app.setup(settings)`
+Call the setup function before any other function. This initializes the primary internal interfaces, allocates internal memory, and starts threaded jobs to pre-download and set up data for the app. Remember to call this function only once.
+
+#### Register Function: `app.register(forEventCallback:WebEvent, withCallback:{(dict:[AnyHashable : Any]?)  -> Void`
+Because the Plattar Engine operates asynchronously, it’s beneficial to listen for events as they happen. For a comprehensive list of events, refer to the WebEvent enum in PlattarWebEvent.h within the PlattarSDK.framework
+
+#### Content View Function: `app.getContentView() as! UIView`
+Sometimes, you need direct access to the internal views. This function returns the managed view used for rendering both the 2D UI (as defined in the CMS) and the 3D Augmented Reality scene. Internally, this view utilizes WebGL for rendering commands.
+
+#### Camera View Function: `app.getCameraView() as! UIView`
+In certain situations, you may need direct access to the internal views. This function returns the managed view used for rendering the Camera/World view. It’s essential for immersing the user in the 3D Augmented Reality world. Internally, this view utilizes Metal, and camera data is delivered via ARKit.
+
+#### Parent View Function: `app.getParentView() as! UIView`
+Use the view returned by this function as a parent view that encapsulates the internal Content/Camera views. You can then add this view to your own view hierarchy.
+
+#### Resize Function: `app.resize(newSize)`
+Use the view returned by this function to resize the UIView instance obtained from app.getParentView(). You can adjust the view size to a custom value. For optimal performance, consider setting the view size to match the device screen dimensions.
+
+#### Screen Size Function: `app.resizeToScreenSize()`
+Use the view returned by this function to resize the UIView instance obtained from app.getParentView(). You can adjust the view size to match the current screen dimensions. This is also the default behavior.
+
+#### Start Function: `app.start()`
+Initiates the Augmented Reality engine and loads the 2D UI defined in the Plattar CMS. The duration of this process depends on device speed and internet connection. Once the engine starts, battery consumption will increase until it’s stopped or paused.
+
+#### Pause Function: `app.pause()`
+When you pause the Augmented Reality module, the 2D UI remains functional. However, this action locks down the system. The template engine won’t be able to automatically resume the engine. Additionally, the template engine can also pause or resume the AR module if AR isn’t in use.
+
+#### Resume Function: `app.resume()`
+Resumes the previously paused Augmented Reality module. The Augmented Reality engine can now be automatically paused by the template engine if it’s not being used (for example, when the user is only navigating the 2D UI and the background camera is not visible)
+
+#### Hide Function: `app.hide()`
+Use the hide views function to internally pause the Augmented Reality engine and remove the 2D UI/Camera Views from the parent view hierarchy. This is useful when Augmented Reality is no longer in use, and you want to save battery. Note that some background processes may continue to run.
+
+#### Show Function: `app.show()`
+Use the show views function to display all previously hidden views.
+
+#### Destroy Function: `app.destroy()`
+Use the destroy function to reset the current Engine, deallocate all memory, and end all background processes. This is useful when Augmented Reality is no longer needed for the current app instance. To re-initialize the engine into a new state, run the setup() function again.
