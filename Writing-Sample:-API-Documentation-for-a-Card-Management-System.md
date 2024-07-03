@@ -30,10 +30,10 @@ Follow the procedure detailed below to gain authorization and authenticate yours
 
 ## Card Management Functions
 The following functions can be performed using this API:
-1. Issuing a New Card
-2. Blocking/Unblocking a Card
-3. Setting the Card Limit
-4. Reporting a Lost/Stolen Card
+1. [Issuing a New Card](https://github.com/thesamhith/Technical-Writing-Portfolio/wiki/Writing-Sample:-API-Documentation-for-a-Card-Management-System#issuing-a-new-card)
+2. [Blocking/Unblocking a Card](https://github.com/thesamhith/Technical-Writing-Portfolio/wiki/Writing-Sample:-API-Documentation-for-a-Card-Management-System#blockingunblocking-a-card)
+3. [Setting the Card Limit](https://github.com/thesamhith/Technical-Writing-Portfolio/wiki/Writing-Sample:-API-Documentation-for-a-Card-Management-System#setting-the-card-limit)
+4. [Reporting a Lost/Stolen Card](https://github.com/thesamhith/Technical-Writing-Portfolio/wiki/Writing-Sample:-API-Documentation-for-a-Card-Management-System#reporting-a-loststolen-card)
 
 ### Issuing a New Card
 Courtesy of this API, you can send a request to the server to issue a new card to the customer with the card type, limit, and expiry date details.
