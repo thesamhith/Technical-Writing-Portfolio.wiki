@@ -1,0 +1,1 @@
+Click on the link to download a copy of the sample white paper.
