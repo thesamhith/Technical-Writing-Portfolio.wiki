@@ -13,5 +13,5 @@ Morphing can be applied to an agent, customer, or both audio channels in accorda
  - You can only play back the morphed interaction if you do not have the **Replay without morphing** privilege.
 
 2. **When downloading or sending an interaction as an attachment:**
-1. You can apply a morphing level of choice to an interaction if you have the _Export without morphing_ privilege.
-2. You can only download or send an interaction containing morphed audio if you do not have the _Export without morphing_ privilege.
+ - You can apply a morphing level of choice to an interaction if you have the _Export without morphing_ privilege.
+ - You can only download or send an interaction containing morphed audio if you do not have the _Export without morphing_ privilege.
