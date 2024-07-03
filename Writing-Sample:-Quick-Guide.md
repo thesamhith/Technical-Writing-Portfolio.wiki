@@ -1,4 +1,4 @@
-# PlayStation Remote Play: More Screens, More Play!
+# PlayStation Remote Play: What is it and how to use it?
 
 ## Contents
 
