@@ -155,4 +155,4 @@ The `POST` method can be used to perform this function.
 "expiryDate": "2025-12-31"
 }`
 
-[Jump to Top](https://github.com/thesamhith/Technical-Writing-Portfolio/wiki/Writing-Sample:-API-Documentation-for-a-Card-Management-System#api-overview)
+[Jump to Top](https://github.com/thesamhith/Technical-Writing-Portfolio/wiki/Writing-Sample:-API-Documentation#api-overview-debitcredit-card-management-system)
