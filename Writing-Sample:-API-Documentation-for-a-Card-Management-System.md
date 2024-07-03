@@ -68,3 +68,31 @@ The `POST` method can be used to perform this function.
 |------|-------------|
 | 200 | Standard response for a successful request |
 | 404 | Response indicating an invalid request or an error on the client end |
+
+### Blocking/Unblocking a Card
+It's possible, by using this API, to send requests to the server for blocking/unblocking a customer's payment card in order to provision enhanced security and control for them over their card.
+
+#### Method Used
+The `PUT` method can be used to perform this function.
+
+#### Corresponding Endpoint
+`{{base_url}}/cards/block-unblock`
+
+#### Request Parameters
+
+| Parameters | Description | Requisite Type | Example Value |
+|------------|-------------|----------------|---------------|
+| cardId | This is the 6-digit alphanumeric card identification number generated during card issuance | Mandatory | Xyz123 |
+| customerID | This is the 9-digit numeric customer identification number | Mandatory | 123456789 |
+| cardType | This is the type of the card | Mandatory | Debit/Credit |
+| limit | This is the debit/credit card limit | Mandatory | 1000 USD |
+| expiryDate | This is the card expiry date | Mandatory | 2025-12-31 |
+
+#### Response Example
+`{ 200 OK
+"cardId": "ABC123",
+"customerId": "123456789",
+"cardType": "debit",
+"blocked": true,
+"expiryDate": "2025-12-31"
+}`
