@@ -8,10 +8,10 @@ Audio interactions between agents and customers can sometimes contain sensitive 
 
 Morphing can be applied to an agent, customer, or both audio channels in accordance with your organization’s data/info-security policies. Read on to know how this is implemented in system.
 
-1. **When playing back a morphed interaction:**
+**When playing back a morphed interaction:**
  - You can play back interactions with the original audio using the _Replay without morphing_ privilege.
- - You can only play back the morphed interaction if you do not have the **Replay without morphing** privilege.
+ - You can only play back the morphed interaction if you do not have the _Replay without morphing_ privilege.
 
-2. **When downloading or sending an interaction as an attachment:**
+**When downloading or sending an interaction as an attachment:**
  - You can apply a morphing level of choice to an interaction if you have the _Export without morphing_ privilege.
  - You can only download or send an interaction containing morphed audio if you do not have the _Export without morphing_ privilege.
