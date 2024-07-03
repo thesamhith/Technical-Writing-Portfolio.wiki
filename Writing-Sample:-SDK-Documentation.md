@@ -32,5 +32,4 @@ The base Plattar engine can be set up using the following code block:
      // provides a single UIView which should be grabbed and put on display manually. For optimal results
      // the App View should be the same size as the Device Screen. Use the resize() functionality if
      // different sizes are required.
-     let appView:UIView = app.getParentView()`
-`}`
+     let appView:UIView = app.getParentView()
